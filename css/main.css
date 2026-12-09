@@ -91,3 +91,85 @@
     --text-width: 65ch;
   }
 }
+
+/* ---------- Шар base: типографіка документа ---------- */
+@layer base {
+  html {
+    font-size: 100%;
+  }
+
+  body {
+    font-family: var(--font-body);
+    font-size: var(--text-m);
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-heading);
+    line-height: 1.25;
+    margin-block: var(--space-l) var(--space-s);
+  }
+
+  h1 {
+    font-size: var(--text-xxl);
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+  }
+
+  h3 {
+    font-size: var(--text-l);
+  }
+
+  p {
+    margin-block: 0 var(--space-m);
+  }
+
+  a {
+    color: var(--color-link);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
+  }
+
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  ul,
+  ol {
+    padding-inline-start: var(--space-l);
+  }
+
+  li + li {
+    margin-block-start: var(--space-xs);
+  }
+
+  table {
+    border-collapse: collapse;
+  }
+
+  caption {
+    font-weight: 600;
+    text-align: start;
+    padding-block-end: var(--space-s);
+  }
+
+  small {
+    font-size: var(--text-s);
+  }
+
+  abbr[title] {
+    text-decoration: underline dotted;
+    cursor: help;
+  }
+}
