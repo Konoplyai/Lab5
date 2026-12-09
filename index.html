@@ -8,7 +8,7 @@
   <meta name="author" content="Конопля Іван, ІН-42/1">
   <link rel="icon" href="./favicon.ico" sizes="any">
   <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
-  <!-- Стилі буде підключено в лабораторній роботі №5 -->
+  <link rel="stylesheet" href="./css/main.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти до основного вмісту</a>
@@ -93,15 +93,15 @@
                  fetchpriority="high">
             <dl class="product-card__details">
               <dt>Категорія</dt>
-              <dd>Насіння</dd>
+              <dd class="product-card__category" data-category="seeds">Насіння</dd>
               <dt>Ціна</dt>
-              <dd><data value="35">35 ₴</data> за пакет (0,2 г)</dd>
+              <dd class="product-card__price"><data value="35">35 ₴</data> за пакет (0,2 г)</dd>
               <dt>На складі</dt>
-              <dd><data value="120">120 шт.</data></dd>
+              <dd class="product-card__stock"><data value="120">120 шт.</data></dd>
               <dt>Надійшов</dt>
-              <dd><time datetime="2026-02-10">10 лютого 2026 р.</time></dd>
+              <dd class="product-card__date"><time datetime="2026-02-10">10 лютого 2026 р.</time></dd>
               <dt>Наявність</dt>
-              <dd>Є в наявності</dd>
+              <dd class="product-card__status" data-in-stock="true">Є в наявності</dd>
             </dl>
             <p class="product-card__description">
               Високорослий сорт для теплиць і відкритого ґрунту. Плоди до 600 г, м'ясисті й солодкі, добре підходять для салатів.
@@ -121,15 +121,15 @@
                  loading="lazy">
             <dl class="product-card__details">
               <dt>Категорія</dt>
-              <dd>Ґрунти та добрива</dd>
+              <dd class="product-card__category" data-category="soil">Ґрунти та добрива</dd>
               <dt>Ціна</dt>
-              <dd><data value="89">89 ₴</data> за мішок</dd>
+              <dd class="product-card__price"><data value="89">89 ₴</data> за мішок</dd>
               <dt>На складі</dt>
-              <dd><data value="40">40 шт.</data></dd>
+              <dd class="product-card__stock"><data value="40">40 шт.</data></dd>
               <dt>Надійшов</dt>
-              <dd><time datetime="2026-03-01">1 березня 2026 р.</time></dd>
+              <dd class="product-card__date"><time datetime="2026-03-01">1 березня 2026 р.</time></dd>
               <dt>Наявність</dt>
-              <dd>Є в наявності</dd>
+              <dd class="product-card__status" data-in-stock="true">Є в наявності</dd>
             </dl>
             <p class="product-card__description">
               Готова суміш торфу, піску й компосту для розсади, кімнатних і садових рослин. Кислотність pH 5,5–6,5.
@@ -149,15 +149,15 @@
                  loading="lazy">
             <dl class="product-card__details">
               <dt>Категорія</dt>
-              <dd>Інструменти</dd>
+              <dd class="product-card__category" data-category="tools">Інструменти</dd>
               <dt>Ціна</dt>
-              <dd><data value="349">349 ₴</data></dd>
+              <dd class="product-card__price"><data value="349">349 ₴</data></dd>
               <dt>На складі</dt>
-              <dd><data value="15">15 шт.</data></dd>
+              <dd class="product-card__stock"><data value="15">15 шт.</data></dd>
               <dt>Надійшов</dt>
-              <dd><time datetime="2026-01-20">20 січня 2026 р.</time></dd>
+              <dd class="product-card__date"><time datetime="2026-01-20">20 січня 2026 р.</time></dd>
               <dt>Наявність</dt>
-              <dd>Є в наявності</dd>
+              <dd class="product-card__status" data-in-stock="true">Є в наявності</dd>
             </dl>
             <p class="product-card__description">
               Ріже гілки діаметром до 25 мм у кілька натискань. Леза зі сталі з антипригарним покриттям, ручки не ковзають.
@@ -177,15 +177,15 @@
                  loading="lazy">
             <dl class="product-card__details">
               <dt>Категорія</dt>
-              <dd>Полив</dd>
+              <dd class="product-card__category" data-category="watering">Полив</dd>
               <dt>Ціна</dt>
-              <dd><data value="219">219 ₴</data></dd>
+              <dd class="product-card__price"><data value="219">219 ₴</data></dd>
               <dt>На складі</dt>
-              <dd><data value="0">0 шт.</data></dd>
+              <dd class="product-card__stock"><data value="0">0 шт.</data></dd>
               <dt>Надійшов</dt>
-              <dd><time datetime="2025-11-05">5 листопада 2025 р.</time></dd>
+              <dd class="product-card__date"><time datetime="2025-11-05">5 листопада 2025 р.</time></dd>
               <dt>Наявність</dt>
-              <dd>Немає в наявності</dd>
+              <dd class="product-card__status" data-in-stock="false">Немає в наявності</dd>
             </dl>
             <p class="product-card__description">
               Легка лійка зі знімним розсіювачем: дрібний душ для розсади або рівний струмінь для грядок.
@@ -205,15 +205,15 @@
                  loading="lazy">
             <dl class="product-card__details">
               <dt>Категорія</dt>
-              <dd>Саджанці та цибулини</dd>
+              <dd class="product-card__category" data-category="seedlings">Саджанці та цибулини</dd>
               <dt>Ціна</dt>
-              <dd><data value="280">280 ₴</data></dd>
+              <dd class="product-card__price"><data value="280">280 ₴</data></dd>
               <dt>На складі</dt>
-              <dd><data value="12">12 шт.</data></dd>
+              <dd class="product-card__stock"><data value="12">12 шт.</data></dd>
               <dt>Надійшов</dt>
-              <dd><time datetime="2026-03-15">15 березня 2026 р.</time></dd>
+              <dd class="product-card__date"><time datetime="2026-03-15">15 березня 2026 р.</time></dd>
               <dt>Наявність</dt>
-              <dd>Є в наявності</dd>
+              <dd class="product-card__status" data-in-stock="true">Є в наявності</dd>
             </dl>
             <p class="product-card__description">
               Дворічний саджанець із закритою кореневою системою. Зимовий сорт, перші плоди на 3–4 рік після посадки.
@@ -233,15 +233,15 @@
                  loading="lazy">
             <dl class="product-card__details">
               <dt>Категорія</dt>
-              <dd>Насіння</dd>
+              <dd class="product-card__category" data-category="seeds">Насіння</dd>
               <dt>Ціна</dt>
-              <dd><data value="28">28 ₴</data> за пакет (1 г)</dd>
+              <dd class="product-card__price"><data value="28">28 ₴</data> за пакет (1 г)</dd>
               <dt>На складі</dt>
-              <dd><data value="200">200 шт.</data></dd>
+              <dd class="product-card__stock"><data value="200">200 шт.</data></dd>
               <dt>Надійшов</dt>
-              <dd><time datetime="2026-02-18">18 лютого 2026 р.</time></dd>
+              <dd class="product-card__date"><time datetime="2026-02-18">18 лютого 2026 р.</time></dd>
               <dt>Наявність</dt>
-              <dd>Є в наявності</dd>
+              <dd class="product-card__status" data-in-stock="true">Є в наявності</dd>
             </dl>
             <p class="product-card__description">
               Класичний бджолозапильний сорт для засолювання. Хрусткі горбкуваті плоди 10–12 см без гіркоти.
@@ -261,15 +261,15 @@
                  loading="lazy">
             <dl class="product-card__details">
               <dt>Категорія</dt>
-              <dd>Ґрунти та добрива</dd>
+              <dd class="product-card__category" data-category="soil">Ґрунти та добрива</dd>
               <dt>Ціна</dt>
-              <dd><data value="129">129 ₴</data> за пакет</dd>
+              <dd class="product-card__price"><data value="129">129 ₴</data> за пакет</dd>
               <dt>На складі</dt>
-              <dd><data value="25">25 шт.</data></dd>
+              <dd class="product-card__stock"><data value="25">25 шт.</data></dd>
               <dt>Надійшов</dt>
-              <dd><time datetime="2026-02-25">25 лютого 2026 р.</time></dd>
+              <dd class="product-card__date"><time datetime="2026-02-25">25 лютого 2026 р.</time></dd>
               <dt>Наявність</dt>
-              <dd>Є в наявності</dd>
+              <dd class="product-card__status" data-in-stock="true">Є в наявності</dd>
             </dl>
             <p class="product-card__description">
               Рівні частки азоту, фосфору й калію для овочів, ягід і квітів. Розчиняється у воді, підходить для підживлення через полив.
@@ -289,15 +289,15 @@
                  loading="lazy">
             <dl class="product-card__details">
               <dt>Категорія</dt>
-              <dd>Саджанці та цибулини</dd>
+              <dd class="product-card__category" data-category="seedlings">Саджанці та цибулини</dd>
               <dt>Ціна</dt>
-              <dd><data value="150">150 ₴</data> за набір</dd>
+              <dd class="product-card__price"><data value="150">150 ₴</data> за набір</dd>
               <dt>На складі</dt>
-              <dd><data value="30">30 шт.</data></dd>
+              <dd class="product-card__stock"><data value="30">30 шт.</data></dd>
               <dt>Надійшов</dt>
-              <dd><time datetime="2025-09-12">12 вересня 2025 р.</time></dd>
+              <dd class="product-card__date"><time datetime="2025-09-12">12 вересня 2025 р.</time></dd>
               <dt>Наявність</dt>
-              <dd>Є в наявності</dd>
+              <dd class="product-card__status" data-in-stock="true">Є в наявності</dd>
             </dl>
             <p class="product-card__description">
               Ранні тюльпани висотою 40–45 см. Висаджують восени на глибину 10–15 см, цвітуть у квітні.
