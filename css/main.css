@@ -193,10 +193,17 @@
   }
 
   /* --- Шапка --- */
+  /* Внутрішній відступ шапки й підвалу вирівнює їхній вміст
+     по лівому краю основного вмісту (main обмежений --content-width) */
+  .site-header,
+  .site-footer {
+    padding-block: var(--space-m);
+    padding-inline: max(var(--space-l), calc((100% - var(--content-width)) / 2 + var(--space-l)));
+  }
+
   .site-header {
     background-color: var(--color-surface);
     border-block-end: var(--border-width) solid var(--color-border);
-    padding: var(--space-m) var(--space-l);
   }
 
   .site-header__brand {
@@ -609,7 +616,7 @@
 
   /* --- Порада садівника --- */
   .garden-tip {
-    max-inline-size: var(--content-width);
+    max-inline-size: calc(var(--content-width) - 2 * var(--space-l));
     margin: 0 auto var(--space-l);
     padding: var(--space-m) var(--space-l);
     background-color: var(--badge-seedlings);
@@ -632,7 +639,6 @@
   .site-footer {
     background-color: var(--color-surface);
     border-block-start: var(--border-width) solid var(--color-border);
-    padding: var(--space-l);
     margin-block-start: var(--space-xl);
     color: var(--color-text-muted);
   }
