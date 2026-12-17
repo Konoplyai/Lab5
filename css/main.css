@@ -828,3 +828,44 @@
     margin-block-start: var(--space-xl);
   }
 }
+
+/* ---------- Шар base: темна тема ----------
+   Лише перевизначення токенів; компоненти не змінюються. */
+@layer base {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-bg: #111711;
+      --color-surface: #1b231c;
+      --color-surface-alt: #243026;
+      --color-text: #e4ede4;
+      --color-text-muted: #a9b8aa;
+      --color-accent: #8fcf8a;
+      --color-on-accent: #0f1a10;
+      --color-link: #9fd99a;
+      --color-border: #7f9481;
+      --color-focus: #ffb347;
+      --color-error: #ff8f85;
+      --color-unavailable: #9aa09a;
+
+      --badge-seeds: #4a2c1f;
+      --badge-seedlings: #23402a;
+      --badge-soil: #3d3221;
+      --badge-tools: #233344;
+      --badge-watering: #1d3a4a;
+
+      --shadow-card: 0 1px 2px rgb(0 0 0 / 0.5), 0 4px 12px rgb(0 0 0 / 0.4);
+    }
+  }
+}
+
+/* ---------- Шар utilities ---------- */
+@layer utilities {
+  .visually-hidden {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
