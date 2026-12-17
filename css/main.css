@@ -653,3 +653,178 @@
     padding-block: var(--space-xs);
   }
 }
+
+/* ---------- Шар components: форми ---------- */
+@layer components {
+  .form,
+  .filters__form {
+    max-inline-size: 40rem;
+  }
+
+  .form__group,
+  .filters__group {
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--radius-m);
+    background-color: var(--color-surface);
+    padding: var(--space-m) var(--space-l) var(--space-s);
+    margin: 0 0 var(--space-l);
+  }
+
+  .form__legend,
+  .filters__group legend {
+    font-family: var(--font-heading);
+    font-size: var(--text-l);
+    font-weight: 700;
+    padding-inline: var(--space-s);
+  }
+
+  .form__field,
+  .filters__field {
+    margin-block-end: var(--space-m);
+  }
+
+  /* Підпис над полем */
+  .form__label,
+  .filters__field label {
+    display: block;
+    font-weight: 600;
+    margin-block-end: var(--space-xs);
+  }
+
+  .filters__field--check label,
+  .form__field--check label,
+  .filters__field input[type="checkbox"] + label {
+    display: inline;
+    font-weight: 400;
+  }
+
+  /* Однакова ширина полів у формі */
+  .form__input,
+  .filters__field input[type="search"],
+  .filters__field select {
+    display: block;
+    inline-size: 100%;
+    min-block-size: 2.75rem;
+    padding: var(--space-s) var(--space-m);
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-s);
+  }
+
+  .form__input--textarea {
+    resize: vertical;
+    min-block-size: 8rem;
+  }
+
+  .form__input[type="file"] {
+    padding: var(--space-s);
+  }
+
+  .form__input:hover {
+    border-color: var(--color-text-muted);
+  }
+
+  .form__input:focus-visible,
+  .filters__field input:focus-visible,
+  .filters__field select:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 1px;
+    border-color: var(--color-focus);
+  }
+
+  /* Підказки, пов'язані через aria-describedby */
+  .form__hint {
+    display: block;
+    margin-block-start: var(--space-xs);
+    font-size: var(--text-s);
+    color: var(--color-text-muted);
+  }
+
+  /* Некоректне значення: колір + товщина рамки + значок у підказці */
+  .form__input:user-invalid {
+    border-color: var(--color-error);
+    border-width: 3px;
+    border-style: dashed;
+  }
+
+  .form__input:user-invalid + .form__hint {
+    color: var(--color-error);
+    font-weight: 600;
+  }
+
+  .form__input:user-invalid + .form__hint::before {
+    content: "⚠ Перевірте значення. ";
+  }
+
+  /* Прапорці й перемикачі */
+  .form__check,
+  .filters__group input,
+  .filters__field input[type="checkbox"] {
+    accent-color: var(--color-accent);
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    vertical-align: middle;
+    margin-inline-end: var(--space-xs);
+  }
+
+  .form__group--inline label,
+  .filters__group label {
+    display: inline-block;
+    margin-inline-end: var(--space-m);
+    padding-block: var(--space-s);
+  }
+
+  /* Кнопки */
+  .form__actions,
+  .filters__actions {
+    margin-block: var(--space-l);
+  }
+
+  .button,
+  .filters__actions button {
+    min-block-size: 2.75rem;
+    padding: var(--space-s) var(--space-l);
+    border-radius: var(--radius-s);
+    font-weight: 700;
+    cursor: pointer;
+    margin-inline-end: var(--space-s);
+  }
+
+  .button--primary,
+  .filters__actions button[type="submit"] {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border: 2px solid var(--color-accent);
+  }
+
+  .button--primary:hover,
+  .filters__actions button[type="submit"]:hover {
+    background-color: var(--color-text);
+    border-color: var(--color-text);
+  }
+
+  .button--secondary,
+  .filters__actions button[type="reset"] {
+    background-color: transparent;
+    color: var(--color-text);
+    border: 2px solid var(--color-border);
+  }
+
+  .button--secondary:hover,
+  .filters__actions button[type="reset"]:hover {
+    border-color: var(--color-text);
+    background-color: var(--color-surface-alt);
+  }
+
+  .button:focus-visible,
+  .filters__actions button:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+  }
+
+  .review {
+    border-block-start: var(--border-width) solid var(--color-border);
+    margin-block-start: var(--space-xl);
+  }
+}
