@@ -768,11 +768,22 @@
     margin-inline-end: var(--space-xs);
   }
 
-  .form__group--inline label,
-  .filters__group label {
+  .form__group--inline label {
     display: inline-block;
     margin-inline-end: var(--space-m);
     padding-block: var(--space-s);
+  }
+
+  /* Категорії фільтра — кожен перемикач із підписом на окремому рядку,
+     щоб перемикач не відривався від свого підпису під час перенесення */
+  .filters__group label {
+    display: inline;
+  }
+
+  .filters__group label::after {
+    content: "";
+    display: block;
+    margin-block-end: var(--space-s);
   }
 
   /* Кнопки */
