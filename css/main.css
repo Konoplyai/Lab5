@@ -173,3 +173,483 @@
     cursor: help;
   }
 }
+
+/* ---------- Шар components: компоненти за BEM ---------- */
+@layer components {
+
+  /* --- Посилання «Перейти до основного вмісту» --- */
+  .skip-link {
+    position: absolute;
+    inset-inline-start: var(--space-m);
+    inset-block-start: calc(-1 * var(--space-xl) * 2);
+    padding: var(--space-s) var(--space-m);
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border-radius: var(--radius-s);
+  }
+
+  .skip-link:focus-visible {
+    inset-block-start: var(--space-s);
+  }
+
+  /* --- Шапка --- */
+  .site-header {
+    background-color: var(--color-surface);
+    border-block-end: var(--border-width) solid var(--color-border);
+    padding: var(--space-m) var(--space-l);
+  }
+
+  .site-header__brand {
+    margin-block-end: var(--space-s);
+    color: var(--color-text-muted);
+  }
+
+  .site-header__logo {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-weight: 700;
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+
+  .site-header__logo::before {
+    content: "🌱 ";
+  }
+
+  /* --- Основна навігація --- */
+  .site-nav__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .site-nav__list li {
+    display: inline-block;
+    margin-block: 0;
+    margin-inline-end: var(--space-s);
+  }
+
+  .site-nav__list a {
+    display: inline-block;
+    min-block-size: 2.75rem;
+    padding: var(--space-s) var(--space-m);
+    border-radius: var(--radius-pill);
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--color-text);
+  }
+
+  .site-nav__list a:hover {
+    background-color: var(--color-surface-alt);
+  }
+
+  .site-nav__list a[aria-current="page"] {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  /* --- Основний вміст --- */
+  main {
+    max-inline-size: var(--content-width);
+    margin-inline: auto;
+    padding: var(--space-l);
+  }
+
+  /* --- Хлібні крихти --- */
+  .breadcrumbs__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: var(--text-s);
+  }
+
+  .breadcrumbs__list li {
+    display: inline;
+  }
+
+  .breadcrumbs__list li + li::before {
+    content: "›";
+    margin-inline: var(--space-s);
+    color: var(--color-text-muted);
+  }
+
+  .breadcrumbs__list a {
+    display: inline-block;
+    padding-block: var(--space-s);
+  }
+
+  .breadcrumbs__list a[aria-current="page"] {
+    color: var(--color-text);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  /* --- Блок «На цій сторінці» --- */
+  .page-toc {
+    background-color: var(--color-surface);
+    border-inline-start: 4px solid var(--color-accent);
+    border-radius: var(--radius-s);
+    padding: var(--space-s) var(--space-l);
+    margin-block: var(--space-m);
+  }
+
+  .page-toc h2 {
+    font-size: var(--text-l);
+    margin-block-start: var(--space-s);
+  }
+
+  .page-toc__list a {
+    display: inline-block;
+    padding-block: var(--space-xs);
+  }
+
+  /* --- Каталог --- */
+  .catalog-page__lead {
+    max-inline-size: var(--text-width);
+    color: var(--color-text-muted);
+    font-size: var(--text-l);
+  }
+
+  .catalog__count {
+    color: var(--color-text-muted);
+  }
+
+  .catalog__list {
+    list-style: none;
+    padding: 0;
+  }
+
+  .catalog__item + .catalog__item {
+    margin-block-start: var(--space-l);
+  }
+
+  /* --- Картка товару --- */
+  .product-card {
+    max-inline-size: 40rem;
+    background-color: var(--color-surface);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--radius-m);
+    box-shadow: var(--shadow-card);
+    padding: var(--space-l);
+  }
+
+  .product-card__title {
+    margin-block-start: 0;
+  }
+
+  .product-card__title a {
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  .product-card__title a:hover {
+    color: var(--color-accent);
+    text-decoration: underline;
+  }
+
+  .product-card__image {
+    display: block;
+    inline-size: 100%;
+    max-inline-size: 24rem;
+    border-radius: var(--radius-s);
+    margin-block-end: var(--space-m);
+  }
+
+  .product-card__details dt {
+    font-size: var(--text-s);
+    color: var(--color-text-muted);
+  }
+
+  .product-card__details dd {
+    margin-inline-start: 0;
+    margin-block-end: var(--space-s);
+  }
+
+  .product-card__price data,
+  .product__price data {
+    font-size: var(--text-l);
+    font-weight: 700;
+    color: var(--color-accent);
+  }
+
+  .product-card__description {
+    max-inline-size: var(--text-width);
+  }
+
+  /* Бейдж категорії — колір за атрибутом data-category */
+  .product-card__category,
+  .product__category {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-m);
+    border-radius: var(--radius-pill);
+    font-size: var(--text-s);
+    font-weight: 600;
+    background-color: var(--color-surface-alt);
+  }
+
+  [data-category="seeds"] { background-color: var(--badge-seeds); }
+  [data-category="seedlings"] { background-color: var(--badge-seedlings); }
+  [data-category="soil"] { background-color: var(--badge-soil); }
+  [data-category="tools"] { background-color: var(--badge-tools); }
+  [data-category="watering"] { background-color: var(--badge-watering); }
+
+  /* Позначка наявності: колір + значок, а не лише колір */
+  [data-in-stock="true"]::before {
+    content: "✔ ";
+    color: var(--color-accent);
+  }
+
+  [data-in-stock="false"] {
+    font-weight: 600;
+  }
+
+  [data-in-stock="false"]::before {
+    content: "✖ ";
+    color: var(--color-error);
+  }
+
+  /* Товару немає в наявності — картка приглушується */
+  .product-card:has([data-in-stock="false"]) {
+    border-style: dashed;
+    background-color: var(--color-surface-alt);
+    box-shadow: none;
+  }
+
+  .product-card:has([data-in-stock="false"]) .product-card__image {
+    opacity: 0.55;
+    filter: grayscale(1);
+  }
+
+  .product-card:has([data-in-stock="false"]) .product-card__price data {
+    color: var(--color-unavailable);
+  }
+
+  /* --- Сторінка деталей --- */
+  .product__figure {
+    margin-inline: 0;
+    margin-block: var(--space-l);
+  }
+
+  .product__image {
+    display: block;
+    inline-size: 100%;
+    max-inline-size: 40rem;
+    border-radius: var(--radius-m);
+    box-shadow: var(--shadow-card);
+  }
+
+  .product__figure figcaption {
+    margin-block-start: var(--space-s);
+    font-size: var(--text-s);
+    color: var(--color-text-muted);
+  }
+
+  .product__section p,
+  .about-page p,
+  .about-page li,
+  .admin-page__note {
+    max-inline-size: var(--text-width);
+  }
+
+  .product__details {
+    max-inline-size: 40rem;
+    background-color: var(--color-surface);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--radius-m);
+    padding: var(--space-m) var(--space-l);
+  }
+
+  .product__details dt {
+    font-weight: 700;
+    color: var(--color-text-muted);
+    font-size: var(--text-s);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .product__details dd {
+    margin-inline-start: 0;
+    padding-block-end: var(--space-s);
+    margin-block-end: var(--space-s);
+    border-block-end: var(--border-width) solid var(--color-surface-alt);
+  }
+
+  .product__details dd:last-of-type {
+    border-block-end: 0;
+  }
+
+  .product__back a::before {
+    content: "← ";
+  }
+
+  /* --- Таблиця даних --- */
+  .data-table {
+    min-inline-size: 60%;
+    background-color: var(--color-surface);
+    border: var(--border-width) solid var(--color-border);
+    margin-block-end: var(--space-l);
+  }
+
+  .data-table th,
+  .data-table td {
+    padding: var(--space-s) var(--space-m);
+    text-align: start;
+    border-block-end: var(--border-width) solid var(--color-border);
+  }
+
+  .data-table thead th {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  .data-table tbody th {
+    font-weight: 600;
+  }
+
+  .data-table tbody tr:nth-child(even) {
+    background-color: var(--color-surface-alt);
+  }
+
+  .data-table__num {
+    text-align: end;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .data-table .data-table__num {
+    text-align: end;
+  }
+
+  /* --- Відео --- */
+  .video {
+    margin-inline: 0;
+  }
+
+  .video video {
+    border-radius: var(--radius-m);
+    background-color: #000;
+  }
+
+  .video figcaption {
+    font-size: var(--text-s);
+    color: var(--color-text-muted);
+  }
+
+  /* --- Блоки, що розкриваються (FAQ і текстовий опис) --- */
+  .faq__item,
+  .video__transcript {
+    max-inline-size: 48rem;
+    background-color: var(--color-surface);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--radius-m);
+    margin-block-end: var(--space-s);
+  }
+
+  .faq__item summary,
+  .video__transcript summary {
+    list-style: none;
+    cursor: pointer;
+    padding: var(--space-m) var(--space-l);
+    font-weight: 600;
+    border-radius: var(--radius-m);
+  }
+
+  .faq__item summary::before,
+  .video__transcript summary::before {
+    content: "+";
+    display: inline-block;
+    inline-size: 1.5em;
+    color: var(--color-accent);
+    font-weight: 700;
+  }
+
+  .faq__item[open] summary::before,
+  .video__transcript[open] summary::before {
+    content: "−";
+  }
+
+  .faq__item[open] summary,
+  .video__transcript[open] summary {
+    background-color: var(--color-surface-alt);
+    border-end-start-radius: 0;
+    border-end-end-radius: 0;
+  }
+
+  .faq__item > p,
+  .video__transcript > ol {
+    margin: 0;
+    padding: var(--space-m) var(--space-l);
+  }
+
+  .video__transcript > ol {
+    padding-inline-start: calc(var(--space-l) * 2);
+  }
+
+  /* --- Сторінка «Про проєкт» --- */
+  .about-page__lead {
+    font-size: var(--text-l);
+    color: var(--color-text-muted);
+  }
+
+  .steps li::marker {
+    color: var(--color-accent);
+    font-weight: 700;
+  }
+
+  .roadmap li::marker {
+    content: "🌿 ";
+  }
+
+  .author {
+    font-style: normal;
+    background-color: var(--color-surface);
+    border-inline-start: 4px solid var(--color-accent);
+    padding: var(--space-m) var(--space-l);
+    max-inline-size: 30rem;
+  }
+
+  /* --- Порада садівника --- */
+  .garden-tip {
+    max-inline-size: var(--content-width);
+    margin: 0 auto var(--space-l);
+    padding: var(--space-m) var(--space-l);
+    background-color: var(--badge-seedlings);
+    border-radius: var(--radius-m);
+  }
+
+  .garden-tip h2 {
+    margin-block-start: var(--space-s);
+  }
+
+  /* --- Сторінки адміністрування --- */
+  .admin-page__note {
+    padding: var(--space-m);
+    background-color: var(--color-surface);
+    border-inline-start: 4px solid var(--color-focus);
+    border-radius: var(--radius-s);
+  }
+
+  /* --- Підвал --- */
+  .site-footer {
+    background-color: var(--color-surface);
+    border-block-start: var(--border-width) solid var(--color-border);
+    padding: var(--space-l);
+    margin-block-start: var(--space-xl);
+    color: var(--color-text-muted);
+  }
+
+  .site-footer h2 {
+    font-size: var(--text-l);
+    margin-block-start: 0;
+    color: var(--color-text);
+  }
+
+  .site-footer__contacts {
+    font-style: normal;
+    margin-block-end: var(--space-m);
+  }
+
+  .site-footer a {
+    display: inline-block;
+    padding-block: var(--space-xs);
+  }
+}
