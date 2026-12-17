@@ -8,6 +8,7 @@
   <meta name="author" content="Конопля Іван, ІН-42/1">
   <link rel="icon" href="./favicon.ico" sizes="any">
   <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/main.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти до основного вмісту</a>
@@ -86,15 +87,15 @@
         <h2 id="characteristics-title">Характеристики</h2>
         <dl class="product__details">
           <dt>Категорія</dt>
-          <dd>Насіння</dd>
+          <dd class="product__category" data-category="seeds">Насіння</dd>
           <dt>Ціна</dt>
-          <dd><data value="35">35 ₴</data> за пакет 0,2 г</dd>
+          <dd class="product__price"><data value="35">35 ₴</data> за пакет 0,2 г</dd>
           <dt>На складі</dt>
-          <dd><data value="120">120 шт.</data></dd>
+          <dd class="product__stock"><data value="120">120 шт.</data></dd>
           <dt>Надійшов</dt>
-          <dd><time datetime="2026-02-10">10 лютого 2026 р.</time></dd>
+          <dd class="product__date"><time datetime="2026-02-10">10 лютого 2026 р.</time></dd>
           <dt>Наявність</dt>
-          <dd>Є в наявності</dd>
+          <dd class="product__status" data-in-stock="true">Є в наявності</dd>
           <dt>Тип рослини</dt>
           <dd>Індетермінантний, висота 1,5–1,8 м</dd>
           <dt>Маса плоду</dt>
@@ -153,18 +154,18 @@
           <tbody>
             <tr>
               <th scope="row">Пакет 0,2 г</th>
-              <td><data value="50">≈ 50 шт.</data></td>
-              <td><data value="35">35 ₴</data></td>
+              <td class="data-table__num"><data value="50">≈ 50 шт.</data></td>
+              <td class="data-table__num"><data value="35">35 ₴</data></td>
             </tr>
             <tr>
               <th scope="row">Пакет 1 г</th>
-              <td><data value="250">≈ 250 шт.</data></td>
-              <td><data value="120">120 ₴</data></td>
+              <td class="data-table__num"><data value="250">≈ 250 шт.</data></td>
+              <td class="data-table__num"><data value="120">120 ₴</data></td>
             </tr>
             <tr>
               <th scope="row">Фермерська упаковка 10 г</th>
-              <td><data value="2500">≈ 2500 шт.</data></td>
-              <td><data value="890">890 ₴</data></td>
+              <td class="data-table__num"><data value="2500">≈ 2500 шт.</data></td>
+              <td class="data-table__num"><data value="890">890 ₴</data></td>
             </tr>
           </tbody>
         </table>

@@ -1,0 +1,93 @@
+/* =========================================================
+   Грядка — таблиця стилів проєкту
+   Автор: Конопля Іван, ІН-42/1
+   Порядок шарів: reset → base → components → utilities.
+   Правила пізнішого шару перемагають правила ранішого
+   незалежно від специфічності селекторів.
+   ========================================================= */
+
+@layer reset, base, components, utilities;
+
+/* ---------- Шар reset: скидання стандартних стилів ---------- */
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  img,
+  video {
+    max-inline-size: 100%;
+    block-size: auto;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    font: inherit;
+  }
+}
+
+/* ---------- Шар base: дизайн-токени ---------- */
+@layer base {
+  :root {
+    color-scheme: light dark;
+
+    /* Кольори (світла тема) */
+    --color-bg: #f5f7f0;          /* тло сторінки: світлий «садовий» відтінок */
+    --color-surface: #ffffff;     /* тло карток, таблиць, форм */
+    --color-surface-alt: #eef2e8; /* чергування рядків таблиці, тло summary */
+    --color-text: #1c2a1e;        /* основний текст */
+    --color-text-muted: #4f5e52;  /* приглушений текст: підказки, підписи */
+    --color-accent: #2e6b30;      /* акцент: кнопка-дія, ціна, активний пункт меню */
+    --color-on-accent: #ffffff;   /* текст на акцентному тлі */
+    --color-link: #2a5d2c;        /* посилання */
+    --color-border: #7a8b7c;      /* рамки полів і карток, контраст ≥ 3 : 1 */
+    --color-focus: #b54a00;       /* обведення фокуса */
+    --color-error: #b3261e;       /* помилка у формі */
+    --color-unavailable: #6b6f6b; /* товар, якого немає в наявності */
+
+    /* Бейджі категорій */
+    --badge-seeds: #fde7d9;
+    --badge-seedlings: #e3f1d6;
+    --badge-soil: #efe3cf;
+    --badge-tools: #dde7f0;
+    --badge-watering: #d8ecf7;
+
+    /* Шрифти */
+    --font-body: system-ui, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    --font-heading: Georgia, "Times New Roman", serif;
+    --font-mono: Consolas, "Cascadia Mono", "Courier New", monospace;
+
+    /* Розміри шрифтів */
+    --text-s: 0.875rem;
+    --text-m: 1rem;
+    --text-l: 1.25rem;
+    --text-xl: 1.75rem;
+    --text-xxl: 2.25rem;
+
+    /* Шкала відступів */
+    --space-xs: 0.25rem;
+    --space-s: 0.5rem;
+    --space-m: 1rem;
+    --space-l: 1.5rem;
+    --space-xl: 2.5rem;
+
+    /* Заокруглення, рамки, тіні */
+    --radius-s: 0.375rem;
+    --radius-m: 0.75rem;
+    --radius-pill: 999px;
+    --border-width: 1px;
+    --shadow-card: 0 1px 2px rgb(28 42 30 / 0.08), 0 4px 12px rgb(28 42 30 / 0.08);
+
+    /* Ширина вмісту */
+    --content-width: 72rem;
+    --text-width: 65ch;
+  }
+}
